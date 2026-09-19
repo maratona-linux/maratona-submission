@@ -4,3 +4,11 @@ debian/maratona-submission.debhelper.log
 debian/maratona-submission.substvars
 debian/maratona-submission/
 debian/debhelper-build-stamp
+
+### Vim ###
+# Swap
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
