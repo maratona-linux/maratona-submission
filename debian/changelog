@@ -1,3 +1,10 @@
+maratona-submission (20260919) noble; urgency=medium
+
+  * Update dependencies and ignore Vim swap files
+  * Update copyright file to 2026
+
+ -- Davi Antônio da Silva Santos <antoniossdavi@gmail.com>  Sat, 19 Sep 2026 12:16:29 -0300
+
 maratona-submission (20240530) noble; urgency=medium
 
   * Migrate package to Ubuntu noble 24.04
